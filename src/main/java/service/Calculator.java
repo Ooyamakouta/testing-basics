@@ -1,25 +1,27 @@
 package service;
 
 public class Calculator {
-    public int plus(int a, int b) {
-        return a+b;
+
+    public int add(int a, int b) {
+        return a + b;
     }
 
-    public int minus(int a,int b) {
-        return a-b;
+    public int subtract(int a, int b) {
+        return a - b;
     }
 
-    public int umn(int a, int b) {
-        return a*b;
+    public int multiply(int a, int b) {
+        return a * b;
     }
 
-    public int del(int a, int b) {
-        if (b==0) {
-            throw new ArithmeticException("eRR");
+    public int divide(int a, int b) {
+        if (b == 0) {
+            throw new ArithmeticException("ERR");
         }
-        return a/b;
+        return a / b;
     }
-    //pow
+
+    // pow
     public double pow(double a, double b) {
         return Math.pow(a, b);
     }
